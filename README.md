@@ -38,7 +38,7 @@ I build production AI and web systems end to end: RAG pipelines with cited answe
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="392" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plates/documind-dark.png">
   <img width="392" alt="DocuMind AI RAG pipeline: documents, chunking, embeddings, ChromaDB, retrieval and cited answers" src="assets/plates/documind-light.png">
@@ -48,7 +48,7 @@ Secure document analysis: upload documents, ask questions and get answers with c
 <sub>FastAPI · React · TypeScript · ChromaDB · Docker · GitHub Actions</sub><br>
 <a href="https://documind-document-analyzer.vercel.app">Live demo</a> · <a href="https://github.com/t-simwa/documind-document-analyzer">Code</a>
 </td>
-<td width="50%" valign="top">
+<td width="392" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plates/gateway-dark.png">
   <img width="392" alt="Enterprise API Gateway system map: React admin dashboard through Nginx to a FastAPI gateway, backed by PostgreSQL and Redis" src="assets/plates/gateway-light.png">
@@ -60,14 +60,14 @@ Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, a
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="392" valign="top">
 <img width="392" alt="Simca Agencies website homepage: the team behind the headline Kenya's Leading Professional Cleaners" src="assets/shots/simca.jpg"><br>
 <strong>Simca Agencies</strong><br>
 Production website for a cleaning company: services, locations, gallery, blog and contact.<br>
 <sub>Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Leaflet</sub><br>
 <a href="https://www.simca-agencies.com/">Live site</a> · <a href="https://github.com/t-simwa/simca-cleaning-website-v1">Code</a>
 </td>
-<td width="50%" valign="top">
+<td width="392" valign="top">
 <img width="392" alt="SwiftCart storefront homepage: rotating hero banner and shop-by-category row" src="assets/shots/swiftcart.jpg"><br>
 <strong>SwiftCart</strong><br>
 Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup.<br>
