@@ -25,30 +25,32 @@ engineer behind 5+ client applications at Simca Agencies.
 
 <sub>Selected client and product work — technology marks, live demos and source.</sub>
 
-<p><strong>DocuMind AI</strong> — Document RAG Engine<br>
-Secure document analysis: upload documents, ask questions and get answers with citations from a RAG pipeline<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-documind-dark.svg"><img src="assets/meridian/stack-documind-light.svg" width="152" height="22" alt="Stack: FastAPI, React, TypeScript, ChromaDB, Docker, GitHub Actions"></picture><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/record-01-documind-dark.svg"><img src="assets/meridian/record-01-documind-light.svg" width="100%" alt="Record 01 — DocuMind AI, Document RAG Engine"></picture>
+
+Secure document analysis: upload documents, ask questions and get answers with citations from a RAG pipeline
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-documind-dark.svg"><img src="assets/meridian/stack-documind-light.svg" width="152" height="22" alt="Stack: FastAPI, React, TypeScript, ChromaDB, Docker, GitHub Actions"></picture><br>
 <a href="https://documind-document-analyzer.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-demo-sm-dark.svg"><img src="assets/buttons/live-demo-sm-light.svg" width="101" height="32" alt="DocuMind AI live demo"></picture></a> <a href="https://github.com/t-simwa/documind-document-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-sm-dark.svg"><img src="assets/buttons/code-sm-light.svg" width="101" height="32" alt="DocuMind AI code"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/rule-dark.svg"><img src="assets/meridian/rule-light.svg" width="100%" alt=""></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/record-02-gateway-dark.svg"><img src="assets/meridian/record-02-gateway-light.svg" width="100%" alt="Record 02 — Enterprise API Gateway, Inventory and Order Gateway"></picture>
 
-<p><strong>Enterprise API Gateway</strong><br>
-Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, React admin dashboard with real-time stock across warehouses<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-gateway-dark.svg"><img src="assets/meridian/stack-gateway-light.svg" width="178" height="22" alt="Stack: FastAPI, PostgreSQL, Redis, React, Nginx, Docker, GitHub Actions"></picture><br>
+Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, React admin dashboard with real-time stock across warehouses
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-gateway-dark.svg"><img src="assets/meridian/stack-gateway-light.svg" width="178" height="22" alt="Stack: FastAPI, PostgreSQL, Redis, React, Nginx, Docker, GitHub Actions"></picture><br>
 <a href="https://github.com/t-simwa/enterprise-api-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-sm-dark.svg"><img src="assets/buttons/code-sm-light.svg" width="101" height="32" alt="Enterprise API Gateway code"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/rule-dark.svg"><img src="assets/meridian/rule-light.svg" width="100%" alt=""></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/record-03-simca-dark.svg"><img src="assets/meridian/record-03-simca-light.svg" width="100%" alt="Record 03 — Simca Agencies, Cleaning Company Website"></picture>
 
-<p><strong>Simca Agencies</strong><br>
-Production website for a cleaning company: services, locations, gallery, blog and contact<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-simca-dark.svg"><img src="assets/meridian/stack-simca-light.svg" width="152" height="22" alt="Stack: Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Leaflet"></picture><br>
+Production website for a cleaning company: services, locations, gallery, blog and contact
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-simca-dark.svg"><img src="assets/meridian/stack-simca-light.svg" width="152" height="22" alt="Stack: Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Leaflet"></picture><br>
 <a href="https://www.simca-agencies.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-site-sm-dark.svg"><img src="assets/buttons/live-site-sm-light.svg" width="101" height="32" alt="Simca Agencies live site"></picture></a> <a href="https://github.com/t-simwa/simca-cleaning-website-v1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-sm-dark.svg"><img src="assets/buttons/code-sm-light.svg" width="101" height="32" alt="Simca Agencies code"></picture></a></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/rule-dark.svg"><img src="assets/meridian/rule-light.svg" width="100%" alt=""></picture></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/record-04-swiftcart-dark.svg"><img src="assets/meridian/record-04-swiftcart-light.svg" width="100%" alt="Record 04 — SwiftCart, Full-Stack E-Commerce"></picture>
 
-<p><strong>SwiftCart</strong><br>
-Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-swiftcart-dark.svg"><img src="assets/meridian/stack-swiftcart-light.svg" width="152" height="22" alt="Stack: React, TypeScript, Node.js, Express, MongoDB, Docker"></picture><br>
+Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/stack-swiftcart-dark.svg"><img src="assets/meridian/stack-swiftcart-light.svg" width="152" height="22" alt="Stack: React, TypeScript, Node.js, Express, MongoDB, Docker"></picture><br>
 <a href="https://swiftcart-commerce-main-swiftcart-f.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/live-demo-sm-dark.svg"><img src="assets/buttons/live-demo-sm-light.svg" width="101" height="32" alt="SwiftCart live demo"></picture></a> <a href="https://github.com/t-simwa/swiftcart-commerce-main"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-sm-dark.svg"><img src="assets/buttons/code-sm-light.svg" width="101" height="32" alt="SwiftCart code"></picture></a></p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/meridian/opener-03-what-i-can-build-dark.svg"><img src="assets/meridian/opener-03-what-i-can-build-light.svg" width="100%" alt="Section 03 — What I can build for you"></picture>
