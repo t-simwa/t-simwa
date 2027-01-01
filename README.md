@@ -36,43 +36,46 @@ I build production AI and web systems end to end: RAG pipelines with cited answe
 
 ## 02 — Selected work
 
+<table>
+<tr>
+<td width="392" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plates/documind-dark.png">
-  <img width="100%" alt="DocuMind AI RAG pipeline: documents, chunking, embeddings, ChromaDB, retrieval and cited answers" src="assets/plates/documind-light.png">
-</picture>
-
-### DocuMind AI — Document RAG Engine
-
-Secure document analysis: upload documents, ask questions and get answers with citations from a RAG pipeline.
-
-<sub>FastAPI · React · TypeScript · ChromaDB · Docker · GitHub Actions</sub> · [Live demo](https://documind-document-analyzer.vercel.app) · [Code](https://github.com/t-simwa/documind-document-analyzer)
-
+  <img width="392" alt="DocuMind AI RAG pipeline: documents, chunking, embeddings, ChromaDB, retrieval and cited answers" src="assets/plates/documind-light.png">
+</picture><br>
+<strong>DocuMind AI</strong> — Document RAG Engine<br>
+Secure document analysis: upload documents, ask questions and get answers with citations from a RAG pipeline.<br>
+<sub>FastAPI · React · TypeScript · ChromaDB · Docker · GitHub Actions</sub><br>
+<a href="https://documind-document-analyzer.vercel.app">Live demo</a> · <a href="https://github.com/t-simwa/documind-document-analyzer">Code</a>
+</td>
+<td width="392" valign="top">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/plates/gateway-dark.png">
-  <img width="100%" alt="Enterprise API Gateway system map: React admin dashboard through Nginx to a FastAPI gateway, backed by PostgreSQL and Redis" src="assets/plates/gateway-light.png">
-</picture>
-
-### Enterprise API Gateway
-
-Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, and a React admin dashboard with real-time stock across warehouses.
-
-<sub>FastAPI · PostgreSQL · Redis · React · Nginx · Docker · GitHub Actions</sub> · [Code](https://github.com/t-simwa/enterprise-api-gateway)
-
-<img width="100%" alt="Simca Agencies website homepage: the team behind the headline Kenya's Leading Professional Cleaners" src="assets/shots/simca.jpg">
-
-### Simca Agencies
-
-Production website for a cleaning company: services, locations, gallery, blog and contact.
-
-<sub>Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Leaflet</sub> · [Live site](https://www.simca-agencies.com/) · [Code](https://github.com/t-simwa/simca-cleaning-website-v1)
-
-<img width="100%" alt="SwiftCart storefront homepage: rotating hero banner and shop-by-category row" src="assets/shots/swiftcart.jpg">
-
-### SwiftCart
-
-Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup.
-
-<sub>React · TypeScript · Node.js · Express · MongoDB · Docker</sub> · [Live demo](https://swiftcart-commerce-main-swiftcart-f.vercel.app) · [Code](https://github.com/t-simwa/swiftcart-commerce-main)
+  <img width="392" alt="Enterprise API Gateway system map: React admin dashboard through Nginx to a FastAPI gateway, backed by PostgreSQL and Redis" src="assets/plates/gateway-light.png">
+</picture><br>
+<strong>Enterprise API Gateway</strong><br>
+Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, and a React admin dashboard with real-time stock across warehouses.<br>
+<sub>FastAPI · PostgreSQL · Redis · React · Nginx · Docker · GitHub Actions</sub><br>
+<a href="https://github.com/t-simwa/enterprise-api-gateway">Code</a>
+</td>
+</tr>
+<tr>
+<td width="392" valign="top">
+<img width="392" alt="Simca Agencies website homepage: the team behind the headline Kenya's Leading Professional Cleaners" src="assets/shots/simca.jpg"><br>
+<strong>Simca Agencies</strong><br>
+Production website for a cleaning company: services, locations, gallery, blog and contact.<br>
+<sub>Next.js · React · TypeScript · Tailwind CSS · Framer Motion · Leaflet</sub><br>
+<a href="https://www.simca-agencies.com/">Live site</a> · <a href="https://github.com/t-simwa/simca-cleaning-website-v1">Code</a>
+</td>
+<td width="392" valign="top">
+<img width="392" alt="SwiftCart storefront homepage: rotating hero banner and shop-by-category row" src="assets/shots/swiftcart.jpg"><br>
+<strong>SwiftCart</strong><br>
+Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup.<br>
+<sub>React · TypeScript · Node.js · Express · MongoDB · Docker</sub><br>
+<a href="https://swiftcart-commerce-main-swiftcart-f.vercel.app">Live demo</a> · <a href="https://github.com/t-simwa/swiftcart-commerce-main">Code</a>
+</td>
+</tr>
+</table>
 
 ## 03 — What I can build for you
 
