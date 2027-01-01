@@ -1,129 +1,75 @@
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### Full-Stack AI Engineer
 
-<header>
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary>
-      <h1 style="display: inline-block">
-        Hi <img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/Hi.gif" width="30px">, I'm Ted Simwa
-      </h1><br />
-    </summary>
-  </ul>
-</div>
-</header>
+I build production AI and web systems end to end: RAG pipelines with cited
+answers, FastAPI and Node services, React and Next.js front ends, and the AWS
+infrastructure and CI/CD that ship them. Engineering since 2022, and sole
+engineer behind 5+ client applications at Simca Agencies.
 
-<table align="left">
-  <tr >
-    <th>
-      <img align="center" width="24" height="24" src="https://img.icons8.com/material-outlined/24/EBEBEB/globe--v1.png" alt="globe--v1"/>
-      <a href="https://www.linkedin.com/in/ted-simwa/" />  Portfolio  
-    </th> 
-    <th>
-   <img align="center" width="24" height="24" src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin"/>   
-  <a href="https://www.linkedin.com/in/ted-simwa/" />   LinkedIn
-    </th>
-     <th>
-       <img align="center" width="24" height="24" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo.png" alt="external-level-up-your-coding-skills-and-quickly-land-a-job-logo-color-tal-revivo"/>
-        <a href="https://leetcode.com/u/tedsimwa/">LeetCode</a>
-     </th>
-  </tr>
-</table>
+**Available for projects and roles** · Nairobi, Kenya (UTC+3, remote-first)
 
-<!--- 3D Contribution Graph -->
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub Contribution Graph" height="700px"/>
-</div>
+[Portfolio](https://tedsimwa.tech) · [Email](mailto:simwated@gmail.com) ·
+[Book a 30-min call](https://calendly.com/simwated/30-min-discovery-call) ·
+[LinkedIn](https://www.linkedin.com/in/ted-simwa/) ·
+[LeetCode](https://leetcode.com/u/tedsimwa/) ·
+[Resume](assets/Ted-Simwa-Resume.pdf)
 
+### Proof
 
-<br>
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- **Sole engineer on 5+ client applications** — designed, built and ran
+  production RAG search, semantic document analysis and data dashboards on
+  AWS; 99% uptime under continuous monitoring across a 12-month engagement.
+- **Client environment provisioning: 2–3 days to under 1 hour** — automated
+  deploys with Docker, GitHub Actions and EC2 across 5+ production apps.
+- **Dashboard load: about 7 s to under 2 s, bundle about 40% smaller** —
+  profiled with Webpack Bundle Analyzer, then fixed with code splitting,
+  caching and asset optimisation.
+- **Model accuracy +15% in three months** — designed a multi-axis
+  code-evaluation rubric (correctness, efficiency, readability, edge cases,
+  security) adopted across evaluators and languages.
 
+### Featured work
 
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">About Me</h2></summary>
-  </ul>
-</div>
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **DocuMind AI** — Document RAG Engine | Secure document analysis: upload documents, ask questions and get answers with citations from a RAG pipeline | FastAPI, React, TypeScript, ChromaDB, Docker, GitHub Actions | [Live demo](https://documind-document-analyzer.vercel.app) · [Code](https://github.com/t-simwa/documind-document-analyzer) |
+| **Enterprise API Gateway** | Inventory and order management gateway: FastAPI and PostgreSQL backend, Redis, React admin dashboard with real-time stock across warehouses | FastAPI, PostgreSQL, Redis, React, Nginx, Docker, GitHub Actions | [Code](https://github.com/t-simwa/enterprise-api-gateway) |
+| **Simca Agencies** | Production website for a cleaning company: services, locations, gallery, blog and contact | Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Leaflet | [Live site](https://www.simca-agencies.com/) · [Code](https://github.com/t-simwa/simca-cleaning-website-v1) |
+| **SwiftCart** | Full-stack e-commerce: React and TypeScript storefront, Node and Express API, MongoDB, Docker setup | React, TypeScript, Node.js, Express, MongoDB, Docker | [Live demo](https://swiftcart-commerce-main-swiftcart-f.vercel.app) · [Code](https://github.com/t-simwa/swiftcart-commerce-main) |
 
+### What I can build for you
 
-<!--Intro start-->
--  I'm a **Full Stack Developer & IT Professional** passionate about building scalable web applications
+- **AI and automation** — RAG document search with cited answers, semantic
+  search, evaluation rubrics and LLM integration into existing workflows.
+- **Web applications** — Next.js, React and TypeScript products from zero to
+  production: booking, dashboards and content sites.
+- **APIs and backends** — Python (FastAPI) and Node services with JWT and
+  OAuth 2.0 authentication, PostgreSQL, Redis and tenant-scoped isolation.
+- **Cloud and delivery** — AWS architecture (EC2, ALB, S3, IAM), Docker,
+  GitHub Actions CI/CD and zero-downtime releases.
 
--  I'm currently working on **Next.js, React, TypeScript, Node.js, MongoDB, and AWS**
+### Capabilities
 
--  I'm currently learning **Microservices, Kubernetes, and Advanced DevOps practices**
+- **Applied AI** — RAG pipelines (chunking, embeddings, vector search, cited
+  answers), semantic search, prompt engineering, model evaluation.
+  ChromaDB, FAISS, pgvector, LangChain.
+- **AI evaluation and data** — multi-axis code-evaluation rubrics across
+  Python, JavaScript and TypeScript; RLHF-adjacent evaluation workflows;
+  image, video and LiDAR annotation pipelines.
+- **Full-stack** — Python, TypeScript, JavaScript, React, Next.js, Node.js,
+  FastAPI, REST APIs, Tailwind CSS.
+- **Data** — PostgreSQL, Redis, MongoDB, SQL, data pipelines.
+- **Cloud and delivery** — AWS (EC2, S3, ALB, IAM, CloudWatch), Docker,
+  GitHub Actions, Linux, Vercel.
 
--  I've keen interest in **DevOps engineering** - learning **CI/CD, IaC, automation, and containerization**
+### Now
 
--  I specialize in **React/Next.js, Node.js, TypeScript, MongoDB, AWS, Docker, Kubernetes**
+Building RAG-based document analysis and evaluation tooling. Open to
+Full-Stack AI Engineer and AI Application Engineer roles and to selected
+contract projects — remote-first, UTC+3, flexible overlap with Europe and
+the Americas.
 
--  Feel free to reach me out **simwated@gmail.com** or <a href="https://www.linkedin.com/in/ted-simwa/" target="_blank">
-    <img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="linkedin" height="25" width="25" />
-  </a>
-<!--Intro end-->
+### Contact
 
-<br> 
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+**Available for projects and roles.**
 
-
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">My Github Stats</h2></summary>
-  </ul>
-</div>
-
-
-
-  <table>
-<tr>
-  <td>
-    <img src="https://github-readme-stats.vercel.app/api?username=t-simwa&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" title="Github Stats"/>  
-
-  </td>
-  <td>
-      <img src="https://nirzak-streak-stats.vercel.app/?user=t-simwa&theme=tokyonight&hide_border=false" alt="Github Streak" title="Github Streak"/> 
-  </td>
-</tr>
-</table>
-
-
-<!--- stats (end) -->
-
-
-<br>
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<!--- Tech Stack (start) -->
-
-
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Tech Stack</h2></summary>
-  </ul>
-</div>
-
-####  Frontend Development:
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,html,css)](https://skillicons.dev)
-
-####  Backend Development:
-[![My Skills](https://skillicons.dev/icons?i=nodejs,express,python,java)](https://skillicons.dev)
-
-####  Databases & Storage:
-[![My Skills](https://skillicons.dev/icons?i=mongodb,redis,postgresql)](https://skillicons.dev)
-
-####  Cloud & DevOps:
-[![My Skills](https://skillicons.dev/icons?i=aws,docker,kubernetes)](https://skillicons.dev)
-
-####  Tools & Testing:
-[![My Skills](https://skillicons.dev/icons?i=git,github,jest,vscode)](https://skillicons.dev)
-
-<!--- Tech Stack (end) -->
-
-<br>
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+[Email](mailto:simwated@gmail.com) · [Book a 30-minute call](https://calendly.com/simwated/30-min-discovery-call) · [Portfolio](https://tedsimwa.tech) · [LinkedIn](https://www.linkedin.com/in/ted-simwa/) · [LeetCode](https://leetcode.com/u/tedsimwa/) · [Resume (PDF)](assets/Ted-Simwa-Resume.pdf)
